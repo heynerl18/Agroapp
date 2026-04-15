@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161981766829",
+    "project_id": "agroapp-77abe",
+    "storage_bucket": "agroapp-77abe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161981766829:android:05bcda9142e7dee8e3ba24",
+        "android_client_info": {
+          "package_name": "com.teamcode.cr.agroapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPsJdEYOqPIhIaNP8DBVRC5_an7zTQMXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
